@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gravifold"
+version = "0.1.0"
+description = "Experimental Linux filesystem with chunk compression, deduplication, and explicit lossy image import"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "CPAL-1.0"
+license-files = ["LICENSE"]
+authors = [{name = "Blaine Bouvier"}]
+dependencies = ["zstandard>=0.22,<1"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Filesystems",
+]
+
+[project.urls]
+Repository = "https://github.com/WebWalker3D/GraviFold"
+Issues = "https://github.com/WebWalker3D/GraviFold/issues"
+
+[project.optional-dependencies]
+media = ["Pillow>=10,<14"]
+mount = ["pyfuse3>=3.4,<4", "trio>=0.25,<1"]
+
+[project.scripts]
+gravifold = "gravifold.cli:main"
+"mkfs.gravifold" = "gravifold.cli:mkfs_main"
+"fsck.gravifold" = "gravifold.cli:fsck_main"
+
+[tool.setuptools.packages.find]
+include = ["gravifold*"]

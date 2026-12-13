@@ -1,0 +1,12 @@
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: condensefs
+  Building wheel for condensefs (pyproject.toml): started
+  Building wheel for condensefs (pyproject.toml): finished with status 'done'
+  Created wheel for condensefs: filename=condensefs-0.1.0-py3-none-any.whl size=40769 sha256=9e061c9c75404d7357e713a7d1535ec8cbd6e2df85d4645ed8bbabdcf1d7d7aa
+  Stored in directory: /tmp/pip-ephem-wheel-cache-grs0n_02/wheels/df/44/8d/1f99ad3f11af8bcdbd82064a5bcf057e291c17a5864fa253ca
+Successfully built condensefs
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip

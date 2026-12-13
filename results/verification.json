@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "native_pyfuse3_verified": false,
+  "kernel_mount_verified": false,
+  "native_mount_blockers": [
+    "/dev/fuse unavailable",
+    "fuse3 development headers/pkg-config metadata unavailable; native pyfuse3 build could not complete"
+  ],
+  "commands": {
+    "tests": {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s tests -v",
+      "exit_code": 0
+    },
+    "compile": {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m compileall -q condensefs tests tools",
+      "exit_code": 0
+    },
+    "benchmark": {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python tools/benchmark.py --output results/benchmark.json",
+      "exit_code": 0
+    },
+    "mount": {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python tools/mount_smoke.py",
+      "exit_code": 77
+    }
+  },
+  "test_count": 78,
+  "package": {
+    "wheel": "condensefs-0.1.0-py3-none-any.whl",
+    "build_exit_code": 0,
+    "isolated_install_exit_code": 0,
+    "installed_engine_round_trip": true,
+    "native_mount_extras_installed": false
+  }
+}

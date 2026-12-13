@@ -1,0 +1,5 @@
+Processing /workspace/scratch/c0ba4b9a21db/deliverables/condensefs-0.1.0-py3-none-any.whl
+Installing collected packages: condensefs
+Successfully installed condensefs-0.1.0
+Installed wheel engine round trip passed: 1120256 bytes d910e99b6c70c014d68ff915903c48308b9566aae1a3a99eaa0517f62d48f024
+Package loaded from: /workspace/scratch/c0ba4b9a21db/.package-smoke/condensefs/__init__.py
